@@ -15,4 +15,17 @@ WAP to ask the user to enter the elements of a matrix of order 2x3 and add all t
 WAP to ask user the number of students and display the names of those students whose name contains more than 8 characters.
 WAP to sort a string array in ascending order
 WAP to collect n number of names of student, store them into an aray, sort in descending order and display the sorted array.
-WAP to reverse a number given by user
+WAP to create a calculator in C that can perform basic arithmetic using switch case
+WAP to collect marks of nth number of students, store them into an array, find out average marks from that array. Now display the result of the student whose marks is above average only.
+WAP to accept the age of 10 different employees and count the number of employees whose age is greater than or equal to 60.
+WAP to accept the age of 10 different employees and count the number of employees whose age is less than 35.
+WAP to store N numbers in array and print out the sum.
+WAP to accept 10 different numbers in array and sort in descending order.
+WAP to enter elements for 2x3 matrix and display its transpose.
+WAP to enter elements for 3x3 matrix and display its sum.
+WAP to calculate total odd numbers from an array of N numbers provided by the user.
+WAP to get mark of N number of students, store them in an array and count how many students have secured more than average.
+re: WAP to collect full name of N number of students and display only the name starting from letter R
+
+
+
