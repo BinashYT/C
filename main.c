@@ -1,22 +1,21 @@
- #include <stdio.h>
- int main(void){
- 
+#include <stdio.h>
+int main(void){
     int n;
- printf("Enter any integer number: "); //122
+    printf("Enter any integer number: ");
     scanf("%d", &n);
 
-    int a=n;
-    int r;
-    int rev =0;
-    while(a > 0){
-        r = a%10; //r = 2
-        a = a/10;
-        rev = rev*10 + r;
+    int count=0;
+    for(int i=1;i<=n;i++){
+        if(n%i == 0){
+            count++;
+        }
     }
 
-    printf("The reversed number is %d", rev);
-
+    if(count > 2){
+        printf("The number %d is composite.", n);
+    }
+    else{
+        printf("The number %d is prime.", n);
+    }
     return 0;
-    
-
- }
+}
