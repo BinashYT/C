@@ -28,6 +28,7 @@ WAP to get mark of N number of students, store them in an array and count how ma
 re: WAP to collect full name of N number of students and display only the name starting from letter R
 WAP to reverse a number given by user.
 WAP to check whether the given number is prime or not
+WAP to sort an array of integers.
 
 
 
