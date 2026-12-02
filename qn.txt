@@ -29,6 +29,6 @@ re: WAP to collect full name of N number of students and display only the name s
 WAP to reverse a number given by user.
 WAP to check whether the given number is prime or not
 WAP to sort an array of integers.
-
+Create a new file called marksheet.c. Declare a character array for the student's name and integer array and of size 5 for marks of 5 subjects. Declare integer variable for total and a flot variable for percentage. Use scanf to read the student's name and a for loop to read marks in 5 subjects. Use another for loop to calculate the total of marks obtained in all 5 subjects and calculate the percentage. Use and if...elseif....else structure to assign a grade based on percentage( 80 and above = A, 60 - 79 = B, 40 - 59 = C, below 40 = F). Display the output in a simple marksheet format, showing the student's name, marks in each subject, total percentage and grade. Debug the program and take the screenshot of the output.
 
 
